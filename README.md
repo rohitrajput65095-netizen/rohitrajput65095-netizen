@@ -71,4 +71,4 @@
 
 ### 📫 Connect With Me
 - 📧 **Email:** rohitrajput65095@gmail.com
-- 💼 **LinkedIn:** [Add your LinkedIn URL here]
+- 💼 **LinkedIn:** https://www.linkedin.com/in/rohitrajput-dev/
