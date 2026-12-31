@@ -1,103 +1,111 @@
  <div align="center">
 
-# Rohit Rajput
+# ROHIT RAJPUT
 
-### Software Developer · AI Engineer · Data Analyst
+### SOFTWARE DEVELOPER | AI ENGINEER | DATA ANALYST
 
-Building practical software, AI-powered applications and data-driven solutions.
+Building intelligent applications. Solving real-world problems through code.
 
-<a href="https://github.com/rohitrajput65095-netizen">
-  <img src="https://komarev.com/ghpvc/?username=rohitrajput65095-netizen&style=flat&color=555555&label=PROFILE+VIEWS" alt="Profile views"/>
-</a>
-<a href="https://www.linkedin.com/in/rohitrajput-dev/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-555555?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/rohitrajput65095-netizen)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rohitrajput-dev/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rohitrajput65095@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I'm a Computer Science undergraduate at **Techno India NJR Institute of Technology**, focused on building useful software and exploring emerging AI technologies.
+Computer Science undergraduate (2023–2027) passionate about software engineering, full-stack development and artificial intelligence.
 
-- 🎓 B.Tech in Computer Science & Engineering (2023–2027)
-- 💻 Interested in Full-Stack Development and Software Engineering.
-- 🤖 Exploring Generative AI, LLM applications and AI-powered automation.
-- 📊 Working with data analytics, SQL and Power BI.
-- 🏆 Smart India Hackathon 2025 — Internal Round Winner.
-- 🚀 Currently building **Crackly**, an AI-powered K-12 learning platform.
+- Developing full-stack applications with Next.js and Python.
+- Exploring Generative AI, LLMs and intelligent automation.
+- Building data-driven solutions using SQL and Power BI.
+- Smart India Hackathon 2025 — Internal Round Winner.
+- Currently developing **Crackly**, an AI-powered learning platform.
 
 ---
 
-## Technical Skills
+## Tech Stack
 
-**Programming Languages**
+**Languages**
 
-`Python` `Java` `JavaScript` `TypeScript` `C++`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-**Frontend & Backend**
+**Development**
 
-`React.js` `Next.js` `Node.js` `FastAPI` `Tailwind CSS`
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs)
 
 **Database & Analytics**
 
-`PostgreSQL` `Supabase` `SQL` `Power BI` `Excel`
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel)
 
 **AI & Cloud**
 
-`Google Gemini API` `Google Cloud` `Docker` `Git`
+![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
 
 ---
 
-## Featured Projects
+## Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Crackly
+### 01. Crackly
 
-AI-powered K-12 learning platform featuring interactive lessons, automated diagrams, voice output and AI-powered doubt resolution.
+AI-powered K-12 learning platform with interactive lessons, automated diagrams, voice output and AI doubt resolution.
 
-**Stack:** Next.js · TypeScript · Supabase · Gemini
+**Built with:** Next.js, TypeScript, Supabase, Gemini
 
-[Live Demo ↗](https://crackly-classroom.vercel.app/) · [Source Code ↗](https://github.com/rohitrajput65095-netizen/crackly)
+[Live Demo](https://crackly-classroom.vercel.app/) · [Repository](https://github.com/rohitrajput65095-netizen/crackly)
 
 </td>
 <td width="50%" valign="top">
 
-### RecoverAI
+### 02. RecoverAI
 
-AI-powered payment and revenue recovery system designed to analyze failed payments and automate recovery workflows.
+AI-powered payment and revenue recovery system with automated decision workflows.
 
-**Stack:** Python · FastAPI · PostgreSQL · AI
+**Built with:** Python, FastAPI, PostgreSQL
 
-[Source Code ↗](https://github.com/rohitrajput65095-netizen/AI-Revenue-Recovery-Agent)
+[Repository](https://github.com/rohitrajput65095-netizen/AI-Revenue-Recovery-Agent)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### IPL Analytics
+### 03. IPL Analysis
 
-Data analytics project exploring IPL statistics and historical trends from 2008–2025.
+Historical IPL data analysis covering seasons from 2008 to 2025.
 
-**Focus:** Sports Data · Analytics
+**Focus:** Data Analytics
 
-[Source Code ↗](https://github.com/rohitrajput65095-netizen/IPL-Analysis)
+[Repository](https://github.com/rohitrajput65095-netizen/IPL-Analysis)
 
 </td>
 <td width="50%" valign="top">
 
-### Indian Defence Analysis
+### 04. Indian Defence Analysis
 
-Data-driven project focused on Indian defence-related information and analysis.
+Data analysis project focused on Indian defence-related information.
 
-**Focus:** Data Analysis · Visualization
+**Focus:** Data Analysis
 
-[Source Code ↗](https://github.com/rohitrajput65095-netizen/Indian-Defence-Analysis)
+[Repository](https://github.com/rohitrajput65095-netizen/Indian-Defence-Analysis)
 
 </td>
 </tr>
@@ -105,34 +113,26 @@ Data-driven project focused on Indian defence-related information and analysis.
 
 ---
 
-## Achievements
-
-- 🏆 **Smart India Hackathon 2025** — Internal Round Winner.
-- 🌍 **Hacktoberfest** — Open-source contributor.
-- 🎓 B.Tech Computer Science & Engineering — 2023–2027.
-
----
-
-## GitHub Statistics
+## Achievement
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rohitrajput65095-netizen&show_icons=true&hide_border=true&theme=default&rank_icon=github" alt="GitHub Stats"/>
+### 🏆 Smart India Hackathon 2025
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitrajput65095-netizen&layout=compact&hide_border=true&theme=default" alt="Top Languages"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=rohitrajput65095-netizen&theme=default&hide_border=true" alt="GitHub Streak"/>
+**Internal Round Winner**
 
 </div>
 
 ---
 
-## Connect With Me
+## Let's Connect
+
+Interested in software development, AI engineering and building impactful products.
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/rohitrajput-dev/) · [GitHub](https://github.com/rohitrajput65095-netizen) · [Email](mailto:rohitrajput65095@gmail.com)
+[GitHub](https://github.com/rohitrajput65095-netizen) · [LinkedIn](https://www.linkedin.com/in/rohitrajput-dev/) · [Email](mailto:rohitrajput65095@gmail.com)
 
-**Open to Software Development, AI and Data Analytics opportunities.**
+*Building. Learning. Improving.*
 
 </div>
